@@ -1,9 +1,21 @@
 <h1 align="center">Hi 👋, I'm Jahson Gonzalez-Allie</h1>
-<h3 align="center">A passionate Network Engineer and Software developer</h3>
+<h3 align="center">Full-stack developer, mostly backend, who builds Foundry VTT modules and macros and writes about how they work.</h3>
 
 ###
 
 <div align="center">
+  <a href="https://developerwebpage.amplify.app" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/static/v1?message=My%20site&label=&color=F2A541&logo=googlechrome&logoColor=black&style=for-the-badge" height="25" alt="My site" />
+  </a>
+  <a href="https://dev.to/jahson_gonzalezallie_91a" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/static/v1?message=DEV&logo=devdotto&label=&color=0A0A0A&logoColor=white&style=for-the-badge" height="25" alt="DEV" />
+  </a>
+  <a href="https://www.youtube.com/@jahsongonzalez-allie8373" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="25" alt="YouTube" />
+  </a>
+  <a href="https://www.youtube.com/@madmasterdesigns" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/static/v1?message=Mad%20Master%20Designs&logo=youtube&label=&color=7A1F1F&logoColor=white&style=for-the-badge" height="25" alt="Mad Master Designs on YouTube" />
+  </a>
   <a href="https://www.linkedin.com/in/jahson-gonzalez-allie-597630220/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn" />
   </a>
@@ -40,20 +52,29 @@
 
 ###
 
-- Maintaining [socketlib-token-mover](https://github.com/JahsonGA/socketlib-token-mover)
+### Find my work
 
-<!---
-([FVTT Spell Effects and Macro](Keep an eye out 👀))
-              ^^ alt name              ^^ link
--->
+My site, [developerwebpage.amplify.app](https://developerwebpage.amplify.app), has three doors:
 
-- Researching **Frameworks and Application Development**
+- **[Foundry modules](https://developerwebpage.amplify.app/modules):** modules and macros for Foundry Virtual Tabletop, with install links and videos. Also on my [Foundry creator page](https://foundryvtt.com/community/skyreaper).
+- **[Code](https://developerwebpage.amplify.app/workshop#code):** backend and full-stack projects. All of them are in [my repositories](https://github.com/JahsonGA?tab=repositories).
+- **[Blog](https://developerwebpage.amplify.app/blog):** how my modules work, also posted on [DEV](https://dev.to/jahson_gonzalezallie_91a).
 
-- Collaborate with Business Actualization
+Games and tabletop material for sale are on [Mad Master Designs](https://www.youtube.com/@madmasterdesigns).
 
-- Developing Spells and Macros for the Foundry virtual tabletop simulator
+### Latest blog posts
 
-- All of my projects are available at [https://github.com/JahsonGA?tab=repositories](https://github.com/JahsonGA?tab=repositories)
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+### Lately I've been
+
+- Building Foundry tools for my first West Marches campaign
+- Maintaining [socketlib-token-mover](https://github.com/JahsonGA/socketlib-token-mover), so players' macros can move tokens without waiting on the GM
+- Automating Wild Magic Surge, Rage and other D&D 5e features in my [macro collection](https://github.com/JahsonGA/FoundryVTT-Macros)
+- Building a [delivery dashboard](https://github.com/JahsonGA/Real-Time-Logistics-Dashboard-with-Predictive-Routing) that predicts ETAs and reroutes late drivers
+- Learning automation and AI through AWS classes
+- Collaborating with Business Actualization
 
 <!--- I regularly write articles on, check back later 👀-->
 
@@ -62,6 +83,7 @@
 - Learn about my experiences [Resume](https://docs.google.com/document/d/19vgzUa9AonvvwCFxXZQouDjRiDfriAimrgrzyeB1j8Q/edit?usp=sharing)
 
 <!--- ⚡ Fun fact **Programmer mood swings between imposter syndrome, and superiority complex are crazy**-->
+
 
 ###
 <!---
