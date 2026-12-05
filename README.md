@@ -4,9 +4,6 @@
 ###
 
 <div align="center">
-  <a href="https://developerwebpage.amplify.app" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/static/v1?message=My%20site&label=&color=F2A541&logo=googlechrome&logoColor=black&style=for-the-badge" height="25" alt="My site" />
-  </a>
   <a href="https://dev.to/jahson_gonzalezallie_91a" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?message=DEV&logo=devdotto&label=&color=0A0A0A&logoColor=white&style=for-the-badge" height="25" alt="DEV" />
   </a>
@@ -54,18 +51,10 @@
 
 ### Find my work
 
-My site, [developerwebpage.amplify.app](https://developerwebpage.amplify.app), has three doors:
-
-- **[Foundry modules](https://developerwebpage.amplify.app/modules):** modules and macros for Foundry Virtual Tabletop, with install links and videos. Also on my [Foundry creator page](https://foundryvtt.com/community/skyreaper).
-- **[Code](https://developerwebpage.amplify.app/workshop#code):** backend and full-stack projects. All of them are in [my repositories](https://github.com/JahsonGA?tab=repositories).
-- **[Blog](https://developerwebpage.amplify.app/blog):** how my modules work, also posted on [DEV](https://dev.to/jahson_gonzalezallie_91a).
-
-Games and tabletop material for sale are on [Mad Master Designs](https://www.youtube.com/@madmasterdesigns).
-
-### Latest blog posts
-
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+- **Foundry modules:** modules and macros for Foundry Virtual Tabletop, on my [Foundry creator page](https://foundryvtt.com/community/skyreaper).
+- **Code:** backend and full-stack projects, all in [my repositories](https://github.com/JahsonGA?tab=repositories).
+- **Blog:** write-ups of how my modules work, first posts coming soon on [DEV](https://dev.to/jahson_gonzalezallie_91a).
+- **[Mad Master Designs](https://www.youtube.com/@madmasterdesigns):** D&D content, plus art, dice and 3D models for sale.
 
 ### Lately I've been
 
@@ -74,7 +63,7 @@ Games and tabletop material for sale are on [Mad Master Designs](https://www.you
 - Automating Wild Magic Surge, Rage and other D&D 5e features in my [macro collection](https://github.com/JahsonGA/FoundryVTT-Macros)
 - Building a [delivery dashboard](https://github.com/JahsonGA/Real-Time-Logistics-Dashboard-with-Predictive-Routing) that predicts ETAs and reroutes late drivers
 - Learning automation and AI through AWS classes
-- Collaborating with Business Actualization
+- Collaborating with AutoBoost
 
 <!--- I regularly write articles on, check back later 👀-->
 
