@@ -59,7 +59,7 @@
 
 <!--- I regularly write articles on, check back later 👀-->
 
-- Ask me about **css, html, java, or Computer Vision**
+- Ask me about **storage objects, custom AIs, custom Identity and Access Management layers, APIs, or Computer Vision**
 
 - Learn about my experiences [Resume](https://docs.google.com/document/d/19vgzUa9AonvvwCFxXZQouDjRiDfriAimrgrzyeB1j8Q/edit?usp=sharing)
 
