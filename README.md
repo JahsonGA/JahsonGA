@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Jahson Gonzalez-Allie</h1>
-<h3 align="center">Professional Software Developer and System Architecture Designer, mostly backend, who builds Foundry VTT modules and macros and writes about how they work.</h3>
+<h3 align="center">Professional Software Developer and System Architecture Designer, full-stack with backend expertise, who builds Foundry VTT modules and macros and writes about how they work.</h3>
+<p align="center"><b>Software developer at AutoBoost</b></p>
 
 ###
 
@@ -63,7 +64,6 @@
 - Automating Wild Magic Surge, Rage and other D&D 5e features in my [macro collection](https://github.com/JahsonGA/FoundryVTT-Macros)
 - Building a [delivery dashboard](https://github.com/JahsonGA/Real-Time-Logistics-Dashboard-with-Predictive-Routing) that predicts ETAs and reroutes late drivers
 - Learning automation and AI through AWS classes
-- Collaborating with AutoBoost
 
 <!--- I regularly write articles on, check back later 👀-->
 
