@@ -47,13 +47,13 @@
 - **Foundry modules:** modules and macros for Foundry Virtual Tabletop, on my [Foundry creator page](https://foundryvtt.com/community/skyreaper).
 - **Code:** backend and full-stack projects, all in [my repositories](https://github.com/JahsonGA?tab=repositories).
 - **Blog:** write-ups of how my modules work, first posts coming soon on [DEV](https://dev.to/jahson_gonzalezallie_91a).
-- **[Mad Master Designs](https://www.youtube.com/@madmasterdesigns):** D&D content, plus art, dice and 3D models for sale.
+- **[Mad Master Designs](https://www.youtube.com/@madmasterdesigns):** D&D content, plus art, dice, and 3D models for sale.
 
 ### Lately I've been
 
 - Building Foundry tools for my first West Marches campaign
 - Maintaining [socketlib-token-mover](https://github.com/JahsonGA/socketlib-token-mover), so players' macros can move tokens without waiting on the GM
-- Automating Wild Magic Surge, Rage and other D&D 5e features in my [macro collection](https://github.com/JahsonGA/FoundryVTT-Macros)
+- Automating Wild Magic Surge, Rage, and other D&D 5e features in my [macro collection](https://github.com/JahsonGA/FoundryVTT-Macros)
 - Building a [delivery dashboard](https://github.com/JahsonGA/Real-Time-Logistics-Dashboard-with-Predictive-Routing) that predicts ETAs and reroutes late drivers
 - Learning automation and AI through AWS classes
 
@@ -61,7 +61,7 @@
 
 - Ask me about **storage objects, custom AIs, custom Identity and Access Management layers, APIs, or Computer Vision**
 
-- Learn about my experiences [Resume](https://docs.google.com/document/d/19vgzUa9AonvvwCFxXZQouDjRiDfriAimrgrzyeB1j8Q/edit?usp=sharing)
+- Read my [resume](https://docs.google.com/document/d/19vgzUa9AonvvwCFxXZQouDjRiDfriAimrgrzyeB1j8Q/edit?usp=sharing)
 
 <!--- ⚡ Fun fact **Programmer mood swings between imposter syndrome, and superiority complex are crazy**-->
 
@@ -84,7 +84,7 @@
   <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://skillicons.dev/icons?i=bash" height="40" alt="Bash" /></a>
 </p>
 
-<h3 align="left">Frameworks & Libraries</h3>
+<h3 align="left">Frameworks and libraries</h3>
 <p align="left">
   <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js" /></a>
   <a href="https://www.djangoproject.com/" target="_blank"><img src="https://skillicons.dev/icons?i=django" height="40" alt="Django" /></a>
@@ -95,7 +95,7 @@
   <a href="https://dotnet.microsoft.com/" target="_blank"><img src="https://skillicons.dev/icons?i=dotnet" height="40" alt=".NET" /></a>
 </p>
 
-<h3 align="left">Tools & Platforms</h3>
+<h3 align="left">Tools and platforms</h3>
 <p align="left">
   <a href="https://www.docker.com/" target="_blank"><img src="https://skillicons.dev/icons?i=docker" height="40" alt="Docker" /></a>
   <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" /></a>
@@ -118,7 +118,7 @@
   <a href="https://learn.microsoft.com/en-us/sql/sql-server/" target="_blank"><img src="https://skillicons.dev/icons?i=mssql" height="40" alt="SQL Server" /></a>
 </p>
 
-<h3 align="left">Hardware / Embedded</h3>
+<h3 align="left">Hardware and embedded</h3>
 <p align="left">
   <a href="https://www.arduino.cc/" target="_blank"><img src="https://skillicons.dev/icons?i=arduino" height="40" alt="Arduino" /></a>
   <a href="https://developer.android.com/studio" target="_blank"><img src="https://skillicons.dev/icons?i=android" height="40" alt="Android Studio" /></a>
