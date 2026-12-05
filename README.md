@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jahson Gonzalez-Allie</h1>
-<h3 align="center">Full-stack developer, mostly backend, who builds Foundry VTT modules and macros and writes about how they work.</h3>
+<h3 align="center">Professional Software Developer and System Architecture Designer, mostly backend, who builds Foundry VTT modules and macros and writes about how they work.</h3>
 
 ###
 
