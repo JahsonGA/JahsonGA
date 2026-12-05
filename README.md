@@ -5,18 +5,10 @@
 ###
 
 <div align="center">
-  <a href="https://dev.to/jahson_gonzalezallie_91a" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/static/v1?message=DEV&logo=devdotto&label=&color=0A0A0A&logoColor=white&style=for-the-badge" height="25" alt="DEV" />
-  </a>
-  <a href="https://www.youtube.com/@jahsongonzalez-allie8373" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="25" alt="YouTube" />
-  </a>
-  <a href="https://www.youtube.com/@madmasterdesigns" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/static/v1?message=Mad%20Master%20Designs&logo=youtube&label=&color=7A1F1F&logoColor=white&style=for-the-badge" height="25" alt="Mad Master Designs on YouTube" />
-  </a>
-  <a href="https://www.linkedin.com/in/jahson-gonzalez-allie-597630220/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn" />
-  </a>
+  <a href="https://dev.to/jahson_gonzalezallie_91a" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/static/v1?message=DEV&logo=devdotto&label=&color=0A0A0A&logoColor=white&style=for-the-badge" height="25" alt="DEV" /></a>
+  <a href="https://www.youtube.com/@jahsongonzalez-allie8373" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="25" alt="YouTube" /></a>
+  <a href="https://www.youtube.com/@madmasterdesigns" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/static/v1?message=Mad%20Master%20Designs&logo=youtube&label=&color=7A1F1F&logoColor=white&style=for-the-badge" height="25" alt="Mad Master Designs on YouTube" /></a>
+  <a href="https://www.linkedin.com/in/jahson-gonzalez-allie-597630220/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn" /></a>
   <!---
   NOTE: because the div is centered, adding new elements will auto-align to the center
   <a href = "hyperlink here" target = "_blank" rel = "noopener noreferrer">
