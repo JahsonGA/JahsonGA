@@ -10,6 +10,7 @@
   <a href="https://www.youtube.com/@jahsongonzalez-allie8373" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="25" alt="YouTube" /></a>
   <a href="https://www.youtube.com/@madmasterdesigns" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/static/v1?message=Mad%20Master%20Designs&logo=youtube&label=&color=7A1F1F&logoColor=white&style=for-the-badge" height="25" alt="Mad Master Designs on YouTube" /></a>
   <a href="https://www.linkedin.com/in/jahson-gonzalez-allie-597630220/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn" /></a>
+  <a href="https://ko-fi.com/jahsonga" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/static/v1?message=Ko-fi&logo=kofi&label=&color=FF5E5B&logoColor=white&style=for-the-badge" height="25" alt="Support me on Ko-fi" /></a>
   <!---
   NOTE: because the div is centered, adding new elements will auto-align to the center
   <a href = "hyperlink here" target = "_blank" rel = "noopener noreferrer">
@@ -51,6 +52,7 @@ My site, [jahsonga-dev.com](https://jahsonga-dev.com), has all of it in one plac
 - **[Code](https://jahsonga-dev.com/workshop#code):** backend and full-stack projects, all in [my repositories](https://github.com/JahsonGA?tab=repositories).
 - **[Blog](https://jahsonga-dev.com/blog):** write-ups of how my modules work, also posted on [DEV](https://dev.to/jahson_gonzalezallie_91a).
 - **[Mad Master Designs](https://www.youtube.com/@madmasterdesigns):** D&D content, plus art, dice, and 3D models for sale.
+- **[Ko-fi](https://ko-fi.com/jahsonga):** if my modules or posts helped you, you can buy me a coffee here.
 
 ### Lately I've been
 
